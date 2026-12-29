@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>持通原入宋 · 第八拍｜雁回桥灯号推演</title>
+<style>
+:root{color-scheme:dark;--bg:#101f23;--line:#425456;--paper:#f4ecd7;--quiet:#b5c7c2;--ochre:#f5c27f;--jade:#a2d7bf;--red:#ffad90;--ink:#122326;--song:"Noto Serif SC","Songti SC","STSong","SimSun",serif;--text:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;--num:Consolas,"SFMono-Regular",monospace;--side:clamp(72px,9vw,124px);--base:clamp(16px,1.18vw,22px);--lh:clamp(38px,min(5vw,6.5vh),68px)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:var(--base)/1.55 var(--text);background:var(--bg);color:var(--paper);font-variant-numeric:tabular-nums;scrollbar-color:var(--line) var(--bg)}
+::selection{background:#eab876;color:var(--ink)}
+.shell{margin:auto;width:min(89vw,1430px);min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:clamp(16px,3.2vh,52px) 0}
+header,footer,.bar,.actions,.tools{display:flex;align-items:center;justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding-bottom:clamp(10px,1.7vh,24px)}
+.brand{display:flex;align-items:center;gap:1.05em;font-family:var(--song);font-weight:650;letter-spacing:.1em}
+.brand strong{letter-spacing:.17em;font-size:1.43em;font-weight:800}
+.brand span{display:flex;align-items:center;gap:1em;color:var(--quiet)}
+.brand span:after{display:block;content:"";width:2.55em;height:1px;background:var(--line)}
+button{font:inherit;color:inherit;background:transparent;border:0;cursor:pointer;padding:0;min-height:44px;outline-offset:5px;transition:background .15s,color .15s,border-color .15s;touch-action:manipulation}
+button:focus-visible{outline:2px solid var(--ochre)}
+.tools{gap:1.6em}
+.subtle{display:inline-flex;align-items:center;gap:.4em;font-size:.92em;color:var(--quiet)}
+.subtle:hover{color:var(--ochre)}
+.tools svg{width:1.1em;height:1.1em;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.copy{margin:clamp(20px,4.3vh,60px) 0 clamp(19px,3.4vh,48px)}
+h1{margin:0 0 .32em;font:700 clamp(35px,min(4.1vw,6.5vh),77px)/1.27 var(--song);text-wrap:balance;letter-spacing:.025em}
+#sub{margin:0;color:var(--quiet);font-size:1.1em;max-width:64em;text-wrap:pretty}
+#sub b{color:var(--ochre);font-weight:500}
+#board{background:#14292d;border-top:1px solid #78857d;border-bottom:1px solid #78857d;position:relative}
+.row{display:grid;grid-template-columns:var(--side) repeat(8,minmax(0,1fr));align-items:stretch;position:relative;text-align:center}
+.row>*{display:flex;align-items:center;justify-content:center;min-width:0;position:relative}
+.row>*+*{border-left:1px solid #32494a}
+.row label{color:var(--quiet);font-size:.96em;letter-spacing:.08em;font-weight:500}
+.nums{font-family:var(--song);color:var(--quiet);font-size:.98em}
+.nums>*{height:clamp(34px,4.9vh,66px)}
+.nums .past{color:var(--paper)}
+.light>*{height:calc(var(--lh) + 4px)}
+.light+.light{padding-bottom:0}
+.light label{font-family:var(--song);font-weight:700}
+.bay{position:relative}
+.await .lamp{opacity:.39}
+.lamp{height:calc(var(--lh) * .76);width:calc(var(--lh) * .75);display:block;position:relative;border:1px solid #778581;border-radius:20%/42%;background:#233639}
+.lamp:before,.lamp:after{content:"";display:block;position:absolute;left:12%;width:76%;height:2px;background:#92a09a}
+.lamp:before{top:-3px}.lamp:after{bottom:-3px}
+.lamp i{position:absolute;inset:0 19%;border-inline:1px solid #556968;border-radius:25%/50%}
+.lamp.on{background:#ffe2a3;border-color:#ffd38a;box-shadow:0 3px 17px 2px #f5aa4f5c}
+.lamp.on:after,.lamp.on:before{background:#eab670}
+.lamp.on i{border-color:#e2a64b;background:#fff3c1}
+.lamp.off{border-color:#6d807e;background:#102124}
+.lamp.off i{border-color:transparent;background:linear-gradient(transparent 47%,#a4b6b1 47% 54%,transparent 54%)}
+.haze{width:68%;height:83%;color:#8da49f}
+.bay.fog{background:#304344}
+.live{background:#274043;color:var(--ochre)!important}
+.readings{font:600 clamp(24px,min(2.4vw,4.2vh),45px)/1 var(--num);color:var(--paper)}
+.readings label{font:500 var(--base)/1.25 var(--text);letter-spacing:.06em}
+.readings>*{height:clamp(43px,6.4vh,77px)}
+#record .question,#record .new,#record .suspect{color:var(--ochre)}
+#record .question{font-weight:800;background:#304344}
+#record .suspect:after{content:"";position:absolute;bottom:9%;left:35%;width:30%;height:2px;background:#f7c98a}
+#record{margin-top:0}
+#proof{border-top:1px solid #5d7371;min-height:calc(2 * clamp(43px,6.4vh,77px));display:flex;flex-direction:column;justify-content:center}
+#proof .readings+.readings{border-top:1px solid #32494a}
+#proof .readings{font-weight:400}
+#proof .readings label{font-family:var(--song);font-size:calc(var(--base) * 1.12);font-weight:700;letter-spacing:.06em;color:var(--paper)}
+#proof .wrong{background:#5a352b;color:#ffcab4;font-weight:700}
+#proof .match label,#proof .correct{color:var(--jade)}
+#proof .match{background:#173930}
+#proof .match .wrong{background:#614536;color:#ffd3a8}
+#proof .erasure{color:#a1b0ad;background:#243a3d}
+#proof .tbd{color:#829893}
+.tbd{color:#829893;font-weight:400}
+#proof .msg{margin:0 auto;padding:.6em 1.3em;line-height:1.75;text-align:center;color:var(--quiet);text-wrap:balance}
+.msg b{font-weight:550;color:var(--ochre)}
+.msg code{font:600 1.17em var(--num);letter-spacing:.12em;color:var(--paper)}
+#proof .flipped{color:var(--ochre);background:#4e402a}
+#note{margin:1em 0 0;min-height:1.75em;color:var(--quiet);line-height:1.65;text-wrap:pretty}
+#note b{color:var(--paper)}
+footer{gap:15px;margin-top:clamp(17px,3.6vh,52px)}
+.hint{font-size:.85em;color:#a8bdb9}
+.actions{gap:clamp(10px,1.4vw,28px);justify-content:flex-end;flex-wrap:wrap}
+.action{font-weight:550;border:1px solid #819491;padding:.68em 1.55em;min-width:7.9em;font-size:1.02em;border-radius:3px}
+.action:hover{border-color:var(--ochre);color:var(--ochre);background:#203234}
+.main{background:var(--ochre);border-color:var(--ochre);color:var(--ink)}
+.main:hover{color:var(--ink);background:#ffd9a5;border-color:#ffd9a5}
+.decide{background:var(--paper);border-color:var(--paper);color:var(--ink);font-family:var(--song);font-size:1.15em;font-weight:750;padding:.46em 1.5em}
+.decide:hover{background:#ffce87;border-color:#ffce87;color:var(--ink)}
+@media(min-width:851px) and (max-height:760px){.shell{padding-block:12px} .copy{margin:2.3vh 0} header{padding-bottom:8px} footer{margin-top:15px} #note{margin-top:10px}}
+@media(max-width:850px){
+ :root{--side:69px;--base:16px;--lh:clamp(30px,5.2vw,44px)}
+ .shell{width:92%}
+ .tools{gap:.85em}.brand,.brand span{gap:.7em}.brand span:after{width:1.2em}
+ .hint{display:none}.actions{width:100%;justify-content:center}footer{margin-top:20px}
+ #sub{font-size:1em}.copy{margin:24px 0}
+}
+@media(max-width:580px){
+ :root{--base:15px;--side:48px;--lh:clamp(23px,6.6vw,35px)}
+ .shell{width:94%;padding:10px 0 20px;justify-content:flex-start}
+ .brand{font-size:14px}.brand strong{font-size:1.3em;letter-spacing:.08em}
+ .brand span:after{display:none}
+ .tools{gap:14px}.tools svg{display:none}
+ h1{font-size:clamp(24px,6.8vw,34px);line-height:1.4;margin-bottom:8px;letter-spacing:.01em}
+ .copy{margin:20px 0}#sub{line-height:1.7}
+ .light>*{height:calc(var(--lh) + 13px)}
+ .nums>*{height:34px}
+ .row label,.readings label{font-size:13px;letter-spacing:0}
+ #proof .readings label{font-size:14px;letter-spacing:0}
+ .readings>*{height:41px} .readings{font-size:22px}
+ #proof{min-height:82px}#proof .msg{font-size:14px;padding:8px 11px}
+ #note{font-size:14px;line-height:1.7}
+ .actions{gap:12px}.action{min-width:5em;padding:.66em .95em}.decide{min-width:6em}
+}
+@media(max-width:360px){.tools{gap:9px}.brand{font-size:13px}.subtle{font-size:13px}.actions{gap:7px}.action{padding-inline:.8em}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style>
+<link rel="icon" href="mark.svg"></head>
+<body>
+<main class="shell">
+<header>
+ <div class="brand"><a href="../index.html#lab/1" style="color:inherit;text-decoration:none;font-size:.84em" aria-label="返回诸渡灯谱">‹ 返回灯谱</a><strong>第八拍</strong></div>
+ <div class="tools">
+ <button class="subtle" id="reset" title="回到开场"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8.5 8.5 0 1 1 1.4 7M4 4v6h6"/></svg>重置</button>
+ <button class="subtle" id="full"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg><span>全屏</span></button>
+ </div>
+</header>
+<section class="copy" aria-live="polite"><h1 id="headline">雁回桥，留还是断？</h1><p id="sub"></p></section>
+<section id="board" aria-label="按时间排列的八拍灯号">
+ <div id="nums" class="row nums"></div>
+ <div id="ref" class="row light"></div>
+ <div id="sig" class="row light"></div>
+ <div id="record" class="row readings"></div>
+ <div id="proof"></div>
+</section>
+<p id="note" aria-live="polite"></p>
+<footer><div class="hint" id="hint"></div><div class="actions" id="actions"></div></footer>
+</main>
+<noscript>请用启用 JavaScript 的浏览器打开此文件。</noscript>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const beats=Array.from({length:8},(_,i)=>i),ch="一二三四五六七八";
+const binary=x=>x.toString(2).padStart(4,"0");
+function encode(x){
+ const data=binary(x),[a,b,c,d]=[...data].map(Number);
+ const v=data+(a^b^c)+(a^b^d)+(a^c^d);
+ return v+[...v].reduce((s,x)=>s^Number(x),0);
+}
+const book=Array.from({length:16},(_,i)=>encode(i));
+const codes=[book[8],book[9]],names=["留桥","断桥"];
+const errors=(v,r)=>[...r].flatMap((s,i)=>s!=="?"&&s!==v[i]?[i]:[]);
+const find=(r,k=1)=>book.filter(v=>errors(v,r).length<=k);
+const seven="10001?0",hard=seven.replace("?","0"),old=find(hard)[0].slice(0,7);
+const fog='<svg class="haze" viewBox="0 0 60 30" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 9h29m5 0h12M14 16h29m6 0h8M3 23h24m6 0h11"/></g></svg>';
+let scene="start",count=0,last="0",vote=null,timer=null,paused=false;
+function row(title,draw){return '<label>'+title+'</label>'+beats.map(draw).join("");}
+function cell(val,cl="",txt=""){return '<span class="'+cl+'"'+(txt?' aria-label="'+txt+'"':'')+'>'+val+'</span>'}
+function stop(){clearTimeout(timer);timer=null}
+function act(id,text,fn,style="action"){
+ const b=document.createElement("button");b.type="button";b.id=id;b.className=style;b.textContent=text;b.addEventListener("click",fn);$("actions").appendChild(b);
+}
+function displayLights(n,unknown){
+ const light=(i,upper)=>{
+  const inView=i<n,hidden=inView&&i===5,lit=inView&&!hidden&&(upper||(seven+last)[i]==="1");
+  const type=!inView?"":lit?"on":"off";
+  const cl="bay "+(!inView?"await":hidden?"fog":(scene==="run"&&i===n-1)||i===7&&n===8?"live":"");
+  const text=!inView?"未收到":hidden?"烟遮":lit?"亮":"暗";
+  return cell(hidden?fog:'<span aria-hidden="true" class="lamp '+type+'"><i></i></span>',cl,'第'+ch[i]+'拍'+text);
+ };
+ $("nums").innerHTML=row("拍次",i=>cell(ch[i],i<n?"past":"tbd"));
+ $("ref").innerHTML=row("上灯",i=>light(i,true));
+ $("sig").innerHTML=row("下灯",i=>light(i,false));
+ const raw=(unknown?seven:hard)+last;
+ $("record").innerHTML=row("所记",i=>cell(i<n?raw[i]:"·",i>=n?"tbd":raw[i]==="?"?"question":i===7?"new":scene==="old"&&i===3?"suspect":""));
+}
+function candidates(reveal,result){
+ const r=seven+(reveal?last:"");
+ return codes.map((v,id)=>{
+  const mismatch=errors(v,r),keep=result&&mismatch.length<=1;
+  const cells=row(names[id],i=>{
+   const hide=i===7&&!reveal;
+   const showError=(result||!reveal)&&mismatch.includes(i);
+   const style=hide?"tbd":i===5?"erasure":showError?"wrong":keep&&i===7?"correct":"";
+   return cell(hide?"·":v[i],style,hide?"尚未揭示":i===5?"此列不计":showError?"第"+ch[i]+"拍冲突":"");
+  });
+  return '<div class="row readings '+(keep?"match":"")+'">'+cells+'</div>';
+ }).join("");
+}
+function render(){
+ let h="",s="",below="",explain="",hint="空格键推进剧情";
+ const msg=t=>'<p class="msg">'+t+'</p>';
+ const hasFog=["question","decide","result"].includes(scene),atEnd=scene==="decide"||scene==="result";
+ displayLights(scene==="start"?0:scene==="run"?count:atEnd?8:7,hasFog);
+ const wasFocused=$("actions").contains(document.activeElement);
+ $("actions").replaceChildren();
+ const forward=(txt,fn)=>act("next",txt,fn,"action main");
+ if(scene==="start"){
+  h="雁回桥，留还是断？";
+  s="雾快合了。最后一批伤兵还没露面，对岸高台只来得及发一遍军令。";
+  explain=msg("上灯报拍，下灯传令。<b>下灯亮记 1，暗记 0。</b><br>头三拍认桥，第四拍定去留，后四拍用来校验。");
+  below="你是桥头的收灯人，负责前七拍。最后一拍由陆都头单独记录，攥在手里，等你复核。";
+  act("skip","直接看记录",()=>go("record"),"subtle");forward("开始收灯",play);
+ }else if(scene==="run"){
+  h=paused?"已停在第"+ch[count-1]+"拍":"第"+ch[count-1]+"拍";
+  s="跟着上灯数拍，留意下灯。桥头的记录兵正在摆下黑白棋子。";
+  explain=msg("下灯亮，白子记 <b>1</b>。下灯暗，黑子记 <b>0</b>。");
+  below="每一列是一个时隙。上灯指示节拍，下灯的亮暗携带消息。";
+  act("skip","跳至第七拍",()=>go("record"),"subtle");
+  forward(paused?"继续收灯":"暂停",pause);hint="空格键暂停或继续";
+ }else if(scene==="record"){
+  h="“先生，该翻哪一枚？”";
+  s="八拍已发完。陆都头攥着最后一枚棋子。许砚说，假如只看错一处，前七拍就能找出它。";
+  explain=msg("三行验灯孔依次露出 <b>①②③⑤</b>、<b>①②④⑥</b>、<b>①③④⑦</b>。<br>白子原本都应为双数，眼前却分别有 <b>2、1、1</b> 枚。");
+  below="第一行正确，后两行出错。哪一枚同时出现在后两行，却没在第一行出现？";
+  act("replay","重看七拍",play,"subtle");forward("照旧法纠错",()=>go("old"));
+ }else if(scene==="old"){
+  h="“翻第四枚。断桥！”";
+  s="第四枚一翻，三行都合了。阿禾一把按住他的手。她父亲还在对岸。";
+  explain='<div class="row readings">'+row("旧法",i=>cell(i===7?"·":old[i],i===3?"flipped":i===7?"tbd":""))+'</div>';
+  below="<b>100</b> 代表雁回桥，第四位 <b>0 留、1 断</b>。按单错规则，伴随式 011 指向第四位。";
+  act("back","回看记录",()=>go("record"),"subtle");forward("听阿禾作证",()=>go("question"));
+ }else if(scene==="question"){
+  h="“第六拍，连上灯都没看见。”";
+  s="阿禾拿走第六枚黑子。这一格记作 <b>?</b>，不参与比较。其余位置至多再看错一拍。";
+  explain=candidates(false,false);
+  below="十六条军令还剩两条。留桥只差<b>第七拍</b>，断桥只差<b>第四拍</b>。谁也说服不了谁。";
+  act("back","回到旧法",()=>go("old"),"subtle");forward("揭晓第八拍",()=>go("decide"));
+ }else if(scene==="decide"){
+  h="上灯亮了，下灯暗着。";
+  s="陆都头摊开左手，一枚黑子。第八拍记作 <b>0</b>。第六格依旧空着，你怎么报令？";
+  explain=candidates(true,false);below="忽略有问号的那一列，逐格对照两行。哪一条和所记灯号至多只差一拍？";
+  hint="按 1 留桥，按 2 断桥";act("yes","留桥",()=>choose(0),"action decide");act("no","断桥",()=>choose(1),"action decide");
+ }else{
+  const r=seven+last,ok=find(r)[0],which=codes.indexOf(ok),diff=errors(ok,r)[0];
+  h=last==="1"?"若末拍亮，军令就成了断桥。":vote===0?"你守住了雁回桥。":"且慢，军令是留桥。";
+  s=last==="1"?"这是对照演示。只改末拍，断桥只差第四拍，留桥却差第七、八拍。":"第六拍被烟吞没，第七拍的下灯被帘角挡住。留桥只差第七拍，断桥却差第四、八拍。";
+  explain=candidates(true,true);
+  below="<b>"+names[which]+" "+ok+"</b>　跳过第六拍，纠正第"+ch[diff]+"拍。扩展汉明码最小距离为 4，能恢复一处擦除加一处误码。";
+  hint="浅绿为结论，暖色为冲突";
+  act("again","再判一次",()=>go("question"),"subtle");
+  forward(last==="0"?"如果末拍亮呢？":"回到原结局",()=>{last=last==="0"?"1":"0";render()});
+ }
+ $("headline").textContent=h;$("sub").innerHTML=s;$("proof").innerHTML=explain;$("note").innerHTML=below;$("hint").textContent=hint;
+ if(wasFocused){let el=$("next")||$("yes");if(el)el.focus({preventScroll:true})}
+}
+function go(key){stop();paused=false;scene=key;if(key!=="result"){last="0";vote=null}render()}
+function advance(){if(count>=7){go("record");return}count++;render();timer=setTimeout(advance,1450)}
+function play(){stop();count=0;scene="run";paused=false;last="0";vote=null;advance()}
+function pause(){stop();paused=!paused;render();if(!paused)timer=setTimeout(advance,1100)}
+function choose(i){vote=i;go("result")}
+$("reset").onclick=()=>go("start");
+if(!document.fullscreenEnabled)$("full").hidden=true;
+$("full").onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch(e){$("full").style.display="none";$("hint").textContent="可按 F11 切换浏览器全屏"}};
+document.addEventListener("fullscreenchange",()=>{$("full").lastElementChild.textContent=document.fullscreenElement?"退出全屏":"全屏"});
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&scene==="run"&&!paused)pause()});
+document.addEventListener("keydown",e=>{
+ if(e.repeat||e.altKey||e.metaKey||e.ctrlKey)return;
+ if(scene==="decide"&&["1","2"].includes(e.key)){e.preventDefault();choose(Number(e.key)-1);return}
+ if(e.key==="ArrowRight"||e.code==="Space"&&(document.activeElement.tagName!=="BUTTON"||document.activeElement.id==="next")){
+  e.preventDefault();const b=$("next");if(b)b.click();
+ }
+});
+render();
+</script>
+</body>
+</html>
